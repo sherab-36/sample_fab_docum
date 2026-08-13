@@ -29,7 +29,7 @@ title: About Me
 
 **Sherab Zangmo / Role** — student
 
-> _"Add your favorite quote or personal tagline here."_
+> _"Never give up."_
 
 A short paragraph about yourself. Describe who you are, what you're passionate about,
 and what drives you. Keep it personal and authentic — this is your space!
