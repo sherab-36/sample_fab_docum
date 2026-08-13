@@ -27,7 +27,7 @@ title: About Me
 
 ## Your Name Here
 
-**Title / Role** — student
+**Sherab Zangmo / Role** — student
 
 > _"Add your favorite quote or personal tagline here."_
 
