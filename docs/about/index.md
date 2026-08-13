@@ -25,7 +25,7 @@ title: About Me
 
 <div class="profile-info" markdown>
 
-## Your Name Here
+## Sherab Zangmo
 
 **Sherab Zangmo / Role** — student
 
